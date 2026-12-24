@@ -40,27 +40,6 @@ A high-performance hardware accelerator for 2D Image Convolution implemented on 
 4. **Benchmarking & Validation:** Results are unpacked, compared element-by-element with software baselines, and benchmarked for latency, speedup, and resource consumption.
 
 ---
-
-## 📂 Repository Structure
-
-```text
-├── source/                  # HLS C++ source files & headers
-│   ├── conv_baseline.cpp
-│   ├── conv_pipeline.cpp
-│   ├── conv_linebuffer.cpp
-│   ├── conv_dataflow.cpp
-│   ├── conv_dataflow_stream.cpp
-│   └── conv_kernels.h
-├── testbench/               # C++ testbench for simulation & verification
-│   └── conv_kernels_tb.cpp
-├── notebooks/               # PYNQ Jupyter notebooks for hardware execution
-├── bitstream/               # Generated .bit and .hwh hardware handoff files
-├── results/                 # Benchmark outputs, CSV logs, and generated plots
-└── README.md
-```
-
----
-
 ## ⚙️ Getting Started
 
 ### Prerequisites
